@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.30.6"
+  version: "0.30.7"
 
 package:
   name: loop
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://github.com/adrianliechti/loop/archive/v${{ version }}.tar.gz
-  sha256: fac22374002ae4a8ea1a31806ae120e464dda228efd19343f002e7e2d580d3b4
+  sha256: 5d13e4d415160bb8f918ce21d305679cb0d29c59dd562369bd07a1a921d2716b
 
 build:
   number: 0
